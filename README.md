@@ -13,7 +13,7 @@
 
 ## 손 랜드마크
 
-![MediaPipe Hands의 21개 랜드마크](hand_landmarks.webp)
+![MediaPipe Hands의 21개 랜드마크](https://raw.githubusercontent.com/Huge-jun/Finger-Holding-Detection/bc5ac256c24609507cec9d4641e7c6c5c4c38534/hand_landmarks.webp)
 
 MediaPipe Hands는 손목을 기준으로 각 손가락의 관절과 끝점을 포함한 21개의 랜드마크를 제공합니다. 본 프로젝트에서는 깊이 좌표를 사용하지 않고 정규화된 이미지 좌표 `x`, `y`를 이용합니다.
 
@@ -100,7 +100,6 @@ python finger_holding_detection.py
 | 경로 | 설명 |
 | --- | --- |
 | [finger_holding_detection.py](finger_holding_detection.py) | 손 랜드마크 추출 및 접힘 판단 코드 |
-| [hand_landmarks.webp](hand_landmarks.webp) | 손 랜드마크 인덱스 참고 이미지 |
 
 ## 제한 사항
 
